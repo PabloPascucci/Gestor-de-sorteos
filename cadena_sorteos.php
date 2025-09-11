@@ -12,8 +12,8 @@
 <body>
 
     <nav class="nav">
-        <!-- <img src="Imagenes/Sorteos.png" title="Sorteos" class="img_radio"> -->
-        <img src="Imagenes/Sorteos_navidad.png" title="Sorteos" class="img_radio_">
+        <img src="Imagenes/Sorteos.png" title="Sorteos" class="img_radio">
+        <!-- <img src="Imagenes/Sorteos_navidad.png" title="Sorteos" class="img_radio_"> -->
     </nav>
 
     <article class="key">

@@ -12,7 +12,7 @@
 
             // Condicional en caso de que la contraseña se correcta o no
             if($_POST){
-                if($pass==="sorteocadena"){
+                if($pass===""){
                     header("Location: notice.php");
                     // CONEXIÓN A LA BD
                     // $connect = mysqli_connect("localhost","u320308767_Vportafolio_",">NzTCD06Tz","u320308767_con_clientes") or die ("Error: No se encontro la Base de Datos.");
